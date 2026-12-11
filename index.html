@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&family=Special+Elite&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="spoiler-gated">
   <nav class="top-nav" aria-label="Case navigation">
     <span class="nav-stamp" aria-hidden="true">SBR</span>
     <a href="#report">Case file</a>
@@ -22,8 +22,17 @@
     <a href="#conclusion">Finding</a>
   </nav>
 
-  <aside class="spoiler-warning" role="alert" aria-label="Part 7 major spoiler warning">
-    <strong>Part 7 — Major spoiler warning</strong>
+  <aside class="spoiler-gate" id="spoiler-gate" role="dialog" aria-modal="true" aria-labelledby="spoiler-title" aria-describedby="spoiler-description">
+    <div class="spoiler-gate-card">
+      <p class="spoiler-gate-kicker">Content advisory</p>
+      <h2 id="spoiler-title">Part 7 — Major spoiler warning</h2>
+      <p id="spoiler-description">This page contains major spoilers for JoJo's Bizarre Adventure: Steel Ball Run.</p>
+      <p class="spoiler-gate-choice">Do you want to view the spoiler content?</p>
+      <div class="spoiler-gate-actions">
+        <button type="button" class="spoiler-accept" id="spoiler-accept">Accept</button>
+        <button type="button" class="spoiler-decline" id="spoiler-decline">Decline</button>
+      </div>
+    </div>
   </aside>
 
   <div class="page-shell">
@@ -244,6 +253,32 @@
   </footer>
   <script>
     (() => {
+      const gate = document.getElementById("spoiler-gate");
+      const title = document.getElementById("spoiler-title");
+      const description = document.getElementById("spoiler-description");
+      const acceptButton = document.getElementById("spoiler-accept");
+      const declineButton = document.getElementById("spoiler-decline");
+      const gateChoice = gate.querySelector(".spoiler-gate-choice");
+
+      acceptButton.addEventListener("click", () => {
+        document.body.classList.remove("spoiler-gated");
+        gate.hidden = true;
+        sessionStorage.setItem("part7SpoilerAccepted", "true");
+      });
+
+      declineButton.addEventListener("click", () => {
+        title.textContent = "Spoiler content hidden";
+        description.textContent = "You declined to view this page's major spoilers.";
+        gateChoice.textContent = "You can change your choice below.";
+      });
+
+      if (sessionStorage.getItem("part7SpoilerAccepted") === "true") {
+        document.body.classList.remove("spoiler-gated");
+        gate.hidden = true;
+      } else {
+        acceptButton.focus();
+      }
+
       const pattern = /(Johnny Joestar|Funny Valentine|Gyro Zeppeli|Johnny|Valentine|Gyro)/gi;
       const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
       const textNodes = [];

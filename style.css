@@ -102,24 +102,105 @@ a:focus-visible {
   background: var(--gold-light);
 }
 
-.spoiler-warning {
-  width: min(1040px, calc(100% - 2rem));
-  margin: 1.25rem auto -1.25rem;
-  padding: 0.75rem 1rem;
-  text-align: center;
-  color: #fff8dc;
-  background: #7a1833;
-  border: 2px solid #d6ac43;
-  box-shadow: 5px 5px 0 var(--purple-deep);
-  font-family: "Special Elite", serif;
-  font-size: clamp(0.78rem, 2vw, 1rem);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  transform: rotate(-0.25deg);
+.spoiler-gated {
+  overflow: hidden;
 }
 
-.spoiler-warning strong {
+.spoiler-gated .top-nav,
+.spoiler-gated .page-shell,
+.spoiler-gated .site-footer {
+  filter: blur(14px);
+  pointer-events: none;
+  user-select: none;
+}
+
+.spoiler-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: rgba(43, 38, 35, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+.spoiler-gate[hidden] {
+  display: none;
+}
+
+.spoiler-gate-card {
+  width: min(31rem, 100%);
+  padding: clamp(1.25rem, 5vw, 2rem);
+  text-align: center;
+  color: var(--ink);
+  background:
+    linear-gradient(rgba(43, 38, 35, 0.025) 1px, transparent 1px),
+    rgba(239, 228, 204, 0.99);
+  background-size: 100% 1.75rem, auto;
+  border: 3px solid #7a1833;
+  box-shadow: 10px 10px 0 var(--purple-deep), 14px 14px 0 rgba(24, 17, 31, 0.18);
+}
+
+.spoiler-gate-kicker {
+  margin: 0 0 0.45rem;
+  color: #7a1833;
+  font-family: "Special Elite", serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.spoiler-gate h2 {
+  margin: 0 0 0.75rem;
+  color: var(--purple-deep);
+  font-family: "Special Elite", serif;
+  font-size: clamp(1.35rem, 5vw, 2.1rem);
+  line-height: 1.15;
+}
+
+#spoiler-description,
+.spoiler-gate-choice {
+  margin: 0.75rem auto;
+}
+
+.spoiler-gate-choice {
   font-weight: 700;
+}
+
+.spoiler-gate-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.spoiler-gate-actions button {
+  min-width: 8rem;
+  padding: 0.7rem 1rem;
+  border: 2px solid var(--ink);
+  font-family: "Special Elite", serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.spoiler-accept {
+  color: #fff8dc;
+  background: var(--green-deep);
+  box-shadow: 4px 4px 0 var(--gold);
+}
+
+.spoiler-decline {
+  color: var(--ink);
+  background: var(--gold-light);
+  box-shadow: 4px 4px 0 var(--purple-deep);
+}
+
+.spoiler-gate-actions button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
 }
 
 .page-shell {
