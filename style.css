@@ -428,22 +428,11 @@ main {
   display: block;
   width: 100%;
   height: 13rem;
-  object-fit: cover;
-  object-position: center 24%;
+  object-fit: contain;
+  object-position: center;
   border: 1px solid rgba(43, 38, 35, 0.2);
   filter: saturate(0.88) contrast(1.02);
-}
-
-.visual-exhibit:last-child img {
-  object-position: center 32%;
-}
-
-.visual-exhibit figcaption {
-  margin-top: 0.45rem;
-  color: var(--green-deep);
-  font-family: "Special Elite", serif;
-  font-size: 0.66rem;
-  line-height: 1.4;
+  background: rgba(43, 38, 35, 0.04);
 }
 
 .source-note strong,
