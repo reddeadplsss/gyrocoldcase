@@ -33,7 +33,7 @@ body {
     linear-gradient(90deg, rgba(24, 17, 31, 0.025) 1px, transparent 1px),
     var(--paper);
   background-size: auto, auto, 24px 24px, 24px 24px, auto;
-  font-family: "DM Sans", sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
   line-height: 1.65;
 }
 
@@ -91,7 +91,7 @@ a:focus-visible {
   padding: 0.35rem 0.65rem;
   text-decoration: none;
   color: var(--ink);
-  font-family: "Space Grotesk", sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-size: 0.86rem;
   border: 1px solid transparent;
 }
@@ -156,7 +156,7 @@ h1,
 h2,
 h3 {
   margin-top: 0;
-  font-family: "Space Grotesk", sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
   line-height: 1.05;
 }
 
@@ -483,127 +483,6 @@ blockquote {
   font-family: "Special Elite", serif;
   font-size: 0.78rem;
   text-transform: uppercase;
-}
-
-/* Dark-case-file surfaces retain the original purple, green, and gold palette. */
-body {
-  background:
-    radial-gradient(circle at 12% 8%, rgba(122, 61, 180, 0.16), transparent 18rem),
-    radial-gradient(circle at 88% 20%, rgba(34, 135, 90, 0.12), transparent 20rem),
-    linear-gradient(rgba(244, 239, 220, 0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(244, 239, 220, 0.025) 1px, transparent 1px),
-    var(--paper);
-  background-size: auto, auto, 24px 24px, 24px 24px, auto;
-}
-
-a {
-  color: var(--purple-soft);
-}
-
-a:hover,
-a:focus-visible {
-  color: var(--green-soft);
-}
-
-.top-nav {
-  background: rgba(23, 19, 28, 0.94);
-  box-shadow: 6px 6px 0 var(--purple), 10px 10px 0 rgba(244, 239, 220, 0.08);
-}
-
-.top-nav a {
-  color: var(--ink);
-}
-
-.top-nav a:hover,
-.top-nav a:focus-visible {
-  color: var(--ink);
-  background: rgba(214, 172, 67, 0.18);
-}
-
-.hero {
-  background:
-    linear-gradient(135deg, rgba(122, 61, 180, 0.16), transparent 50%),
-    var(--paper-deep);
-  border-color: var(--gold);
-  box-shadow: 12px 12px 0 var(--purple-deep), 16px 16px 0 rgba(244, 239, 220, 0.08);
-}
-
-.eyebrow,
-.panel-kicker {
-  color: var(--green-soft);
-}
-
-.hero h1 {
-  color: var(--purple-soft);
-}
-
-.hero h2 {
-  color: var(--green-soft);
-}
-
-.panel {
-  background: rgba(37, 32, 46, 0.96);
-  border-color: var(--purple);
-  box-shadow: 8px 8px 0 var(--shadow), 12px 12px 0 rgba(34, 135, 90, 0.16);
-}
-
-.panel:nth-of-type(even) {
-  border-color: var(--green);
-  box-shadow: 8px 8px 0 var(--shadow), 12px 12px 0 rgba(122, 61, 180, 0.16);
-}
-
-.panel h2 {
-  color: var(--purple-soft);
-}
-
-.panel:nth-of-type(even) h2 {
-  color: var(--green-soft);
-}
-
-.case-field {
-  background: rgba(214, 172, 67, 0.1);
-}
-
-.case-field strong,
-.profile dt,
-.timeline time,
-.evidence h3 {
-  color: var(--purple-soft);
-}
-
-.profile {
-  background: linear-gradient(145deg, rgba(134, 189, 150, 0.12), transparent);
-}
-
-.profile:nth-child(2) {
-  background: linear-gradient(145deg, rgba(181, 139, 211, 0.12), transparent);
-}
-
-.profile h3,
-.profile:nth-child(2) h3 {
-  color: var(--green-soft);
-}
-
-.profile:nth-child(2) h3 {
-  color: var(--purple-soft);
-}
-
-.timeline p,
-.evidence {
-  background: rgba(244, 239, 220, 0.035);
-}
-
-.timeline p::before {
-  border-color: var(--paper-deep);
-}
-
-blockquote {
-  background: rgba(214, 172, 67, 0.1);
-}
-
-.case-status strong,
-.site-footer {
-  color: var(--green-soft);
 }
 
 @media (max-width: 760px) {
