@@ -14,46 +14,66 @@
 <body>
   <nav class="top-nav" aria-label="Case navigation">
     <span class="nav-stamp" aria-hidden="true">SBR</span>
-    <a href="#report">Report</a>
-    <a href="#profiles">Profiles</a>
-    <a href="#timeline">Timeline</a>
-    <a href="#evidence">Evidence</a>
-    <a href="#related">Related</a>
-    <a href="#conclusion">Conclusion</a>
+    <a href="#report">Case file</a>
+    <a href="#profiles">Persons</a>
+    <a href="#timeline">Incident log</a>
+    <a href="#evidence">Exhibits</a>
+    <a href="#related">Cross-reference</a>
+    <a href="#conclusion">Finding</a>
   </nav>
 
   <div class="page-shell">
     <header class="hero" id="report">
       <div>
-        <p class="eyebrow">Steel Ball Run / Case File 1890</p>
+        <p class="eyebrow">Steel Ball Run / Supplemental Investigation</p>
         <h1>The Fall</h1>
         <h2>Gyro Zeppeli's Death</h2>
         <p class="hero-tagline">Was the assassin struck down—or defeated by the system that sent him west?</p>
+        <div class="hero-fileline">
+          <span>Case no. <strong>1890-Z</strong></span>
+          <span>File status <strong>Reopened</strong></span>
+          <span>Review type <strong>Narrative analysis</strong></span>
+        </div>
       </div>
       <div class="case-seal" aria-label="Case status: reopened">
-        <span>Reopened Case<strong>01</strong></span>
+        <span>Reopened File<strong>01</strong></span>
       </div>
+      <span class="folder-tab" aria-hidden="true">COLD CASE UNIT</span>
     </header>
 
     <main>
-      <section class="panel" aria-labelledby="official-title">
-        <p class="panel-kicker">Official case report</p>
+      <section class="panel case-summary" aria-labelledby="official-title">
+        <div class="document-heading">
+          <p class="panel-kicker">Case cover / 01</p>
+          <span class="classification">Fictional case study</span>
+        </div>
         <h2 id="official-title">Case 1890-Z</h2>
+        <p class="document-subtitle">Subject: Gyro Zeppeli <span class="subtitle-separator">•</span> Incident: fatal confrontation during the Steel Ball Run</p>
         <div class="case-grid">
           <p class="case-field"><strong>Primary work</strong><em>JoJo's Bizarre Adventure: Steel Ball Run</em></p>
           <p class="case-field"><strong>Individual</strong>Gyro Zeppeli</p>
           <p class="case-field"><strong>Location</strong>Across the United States; decisive action near the Philadelphia route</p>
           <p class="case-field"><strong>Central question</strong>Who or what ultimately caused Gyro Zeppeli's death?</p>
         </div>
-        <p>Gyro Zeppeli enters the Steel Ball Run race as a royal executioner sent to save an innocent child. The race becomes a journey in which he teaches Johnny Joestar the Spin, challenges authority, and searches for the Corpse. His final confrontation occurs after he loses ground to Funny Valentine and his agents. Gyro is struck down while continuing to protect Johnny and the goal they have pursued together. This investigation examines whether Valentine alone is responsible or whether Gyro's loyalty, the King's command, and America's race machinery also determined his end.</p>
+        <div class="finding-key" aria-label="Evidence interpretation key">
+          <span><i class="key-mark key-fact"></i> Source-stated event</span>
+          <span><i class="key-mark key-inference"></i> Investigative inference</span>
+          <span><i class="key-mark key-unknown"></i> Not established in source</span>
+        </div>
+        <p class="summary-copy">Gyro Zeppeli enters the Steel Ball Run race as a royal executioner sent to save an innocent child. The race becomes a journey in which he teaches Johnny Joestar the Spin, challenges authority, and searches for the Corpse. His final confrontation occurs after he loses ground to Funny Valentine and his agents. Gyro is struck down while continuing to protect Johnny and the goal they have pursued together. This review distinguishes the narrative's stated events from its interpretation of responsibility.</p>
+        <p class="source-note"><strong>Scope note:</strong> This is a fictional case analysis, not a police record. Exact dates, times, physical evidence handling, and independent witness statements are not supplied where the source does not establish them.</p>
       </section>
 
       <section class="panel" id="profiles" aria-labelledby="profiles-title">
-        <p class="panel-kicker">Persons of interest</p>
-        <h2 id="profiles-title">Character Profiles</h2>
+        <div class="document-heading">
+          <p class="panel-kicker">Persons of interest / Exhibits A–C</p>
+          <span class="margin-note">See incident log</span>
+        </div>
+        <h2 id="profiles-title">Subject &amp; Persons of Interest</h2>
         <div class="profile-grid">
-          <article class="profile">
+          <article class="profile profile-gyro">
             <h3>Gyro Zeppeli</h3>
+            <p class="profile-role">A / Deceased subject</p>
             <dl>
               <dt>Relationship</dt><dd>Victim and central subject.</dd>
               <dt>Personality</dt><dd>Charismatic, sarcastic, disciplined, compassionate, and morally curious.</dd>
@@ -63,6 +83,7 @@
           </article>
           <article class="profile profile-johnny">
             <h3>Johnny Joestar</h3>
+            <p class="profile-role">B / Surviving partner</p>
             <dl>
               <dt>Relationship</dt><dd>Gyro's student, partner, and surviving witness.</dd>
               <dt>Personality</dt><dd>Initially bitter and dependent; becomes determined and empathetic.</dd>
@@ -72,6 +93,7 @@
           </article>
           <article class="profile profile-valentine">
             <h3>Funny Valentine</h3>
+            <p class="profile-role">C / Principal suspect</p>
             <dl>
               <dt>Relationship</dt><dd>President of the United States and direct political antagonist.</dd>
               <dt>Personality</dt><dd>Patriotic, ruthless, strategic, and self-sacrificing.</dd>
@@ -83,47 +105,97 @@
       </section>
 
       <section class="panel" id="timeline" aria-labelledby="timeline-title">
-        <p class="panel-kicker">Chronology</p>
-        <h2 id="timeline-title">Timeline of Events</h2>
+        <div class="document-heading">
+          <p class="panel-kicker">Chronology / Incident log 02</p>
+          <span class="classification">Times not stated</span>
+        </div>
+        <h2 id="timeline-title">Incident Log</h2>
+        <p class="section-intro">Sequence is recorded at the level supported by the narrative; no clock times are inferred.</p>
         <ol class="timeline">
-          <li><time>1890 · San Diego</time><p>Gyro enters the Steel Ball Run to win the Corpse and save Marco, the condemned child.</p></li>
-          <li><time>Early stages</time><p>Gyro meets Johnny and begins teaching him the Spin, turning a personal execution mission into a partnership.</p></li>
-          <li><time>Across the route</time><p>Gyro and Johnny repeatedly encounter rival racers and hidden Stand users employed to stop or manipulate them.</p></li>
-          <li><time>Corpses gathered</time><p>The pair become active seekers of the Saint's Corpse while the United States government takes interest in their progress.</p></li>
-          <li><time>Philadelphia</time><p>Gyro becomes separated from Johnny during the final chase and confronts President Valentine's forces alone.</p></li>
-          <li><time>Final stand</time><p>Gyro is executed in an ambush. Johnny later realizes that Gyro's knowledge of the Spin has secured his own chance to continue.</p></li>
+          <li><time>Race begins<br><small>San Diego · 1890</small></time><p>Gyro enters the Steel Ball Run with the stated aim of winning Marco's release. <span class="log-tag">SOURCE EVENT</span></p></li>
+          <li><time>Early stages<br><small>Date not stated</small></time><p>Gyro meets Johnny and teaches him the Spin; the original mission develops into a partnership. <span class="log-tag inference-tag">SEQUENCE SUMMARY</span></p></li>
+          <li><time>Across the route<br><small>Date not stated</small></time><p>The pair encounter rival racers and Stand users; the government becomes interested in the Corpse. <span class="log-tag">SOURCE EVENT</span></p></li>
+          <li><time>Final pursuit<br><small>Philadelphia route</small></time><p>Gyro is separated from Johnny and faces Valentine's forces without him. Exact location and time are not specified here. <span class="log-tag unknown-tag">DETAIL UNCONFIRMED</span></p></li>
+          <li><time>Fatal encounter<br><small>Clock time unknown</small></time><p>Gyro is killed during the confrontation. Johnny survives and later carries forward Gyro's knowledge of the Spin. <span class="log-tag">SOURCE EVENT</span></p></li>
         </ol>
       </section>
 
       <section class="panel" id="evidence" aria-labelledby="evidence-title">
-        <p class="panel-kicker">Case materials</p>
-        <h2 id="evidence-title">Evidence Log</h2>
+        <div class="document-heading">
+          <p class="panel-kicker">Case materials / Exhibits D–H</p>
+          <span class="classification">Source-based review</span>
+        </div>
+        <h2 id="evidence-title">Exhibit Register</h2>
+        <p class="section-intro">Each exhibit records a narrative element and the limited conclusion it supports. These are analytical references, not recovered physical objects.</p>
+        <div class="evidence-register" role="table" aria-label="Evidence register">
+          <div class="register-row register-head" role="row">
+            <span role="columnheader">Item</span><span role="columnheader">Material reviewed</span><span role="columnheader">Provenance / custody</span>
+          </div>
+          <div class="register-row" role="row">
+            <span role="cell">D-01</span><span role="cell">Gyro's mission and Marco's sentence</span><span role="cell">Steel Ball Run narrative · physical custody not applicable</span>
+          </div>
+          <div class="register-row" role="row">
+            <span role="cell">D-02</span><span role="cell">Final pursuit and fatal encounter</span><span role="cell">Steel Ball Run narrative · exact time/location not established</span>
+          </div>
+          <div class="register-row" role="row">
+            <span role="cell">D-03</span><span role="cell">Gyro's instruction in the Spin</span><span role="cell">Narrative account · reviewed as testimony within the work</span>
+          </div>
+          <div class="register-row" role="row">
+            <span role="cell">D-04</span><span role="cell">Steel balls and their use</span><span role="cell">Narrative account · no physical item examined</span>
+          </div>
+          <div class="register-row" role="row">
+            <span role="cell">D-05</span><span role="cell">Account of the fatal encounter</span><span role="cell">Narrative account · no forensic scene record</span>
+          </div>
+        </div>
+        <div class="custody-note"><strong>Chain of custody:</strong> Not applicable to this fictional literary review. No physical evidence, collection record, or independent forensic examination is represented.</div>
+        <div class="visual-exhibits" aria-label="Supplemental visual exhibits">
+          <figure class="visual-exhibit">
+            <span class="visual-exhibit-id">D-06 / Subject reference</span>
+            <img src="images/gyroportrait.png" alt="Illustration of Gyro Zeppeli holding a steel ball" loading="lazy" decoding="async">
+            <figcaption>Character reference image · not an identification photograph.</figcaption>
+          </figure>
+          <figure class="visual-exhibit">
+            <span class="visual-exhibit-id">D-07 / Partner context</span>
+            <img src="images/gyroholdingjohhny.png" alt="Illustration of Gyro and Johnny together during the race" loading="lazy" decoding="async">
+            <figcaption>Illustrated scene of Gyro and Johnny · contextual source material.</figcaption>
+          </figure>
+          <figure class="visual-exhibit">
+            <span class="visual-exhibit-id">D-08 / Final encounter</span>
+            <img src="images/Gyro_wounded.png" alt="Illustration depicting Gyro wounded during the final confrontation" loading="lazy" decoding="async">
+            <figcaption>Narrative illustration of the fatal encounter · not forensic documentation.</figcaption>
+          </figure>
+        </div>
         <div class="evidence-list">
           <article class="evidence">
+            <p class="exhibit-label">Exhibit D-01 / Motive &amp; mission</p>
             <h3>Gyro's mission</h3>
             <p>Gyro begins the race with a private reason: a child named Marco has been sentenced to die in Naples. The prize race therefore binds justice to a public spectacle. His original goal suggests that the kingdom's system is not acting fairly, yet it also leaves him dependent on the race for a remedy.</p>
             <blockquote>“Marco is just a child. I have to save him.”</blockquote>
             <p>The statement reveals compassion beneath his humor, but it also shows that personal loyalty replaces institutional certainty. It makes his death tragic because he did not enter for personal fame.</p>
           </article>
           <article class="evidence">
+            <p class="exhibit-label">Exhibit D-02 / Instruction record</p>
             <h3>The Spin as a lesson</h3>
             <p>Gyro repeatedly teaches Johnny that motion is not limited to the body; it can be a discipline of balance and intention. The lesson transfers responsibility from an isolated victim to a partnership. Johnny survives because Gyro's knowledge continues after Gyro is gone.</p>
             <blockquote>“The technique of the Steel Ball is to bring out the spin.”</blockquote>
             <p>The phrase is literal and symbolic. It presents progress as something repeated and developed, rather than as a single heroic act. That symbolism helps explain why Gyro's death is an ending for his body but not his influence.</p>
           </article>
           <article class="evidence">
+            <p class="exhibit-label">Exhibit D-03 / Suspect's stated rationale</p>
             <h3>Valentine's national logic</h3>
             <p>Valentine believes that collecting the Corpse will guarantee a perfect future for the United States. He treats other people as components of a national plan rather than as individuals. The philosophy gives the president a reason to eliminate anyone who stands between him and the remains.</p>
             <blockquote>“I want to make the United States the greatest nation!”</blockquote>
             <p>Valentine's ambition explains the direct danger Gyro faces. It also enlarges responsibility beyond one gunshot: ideology turns private lives into acceptable sacrifices. His aim resembles a machine that will continue crushing individuals after the president himself disappears.</p>
           </article>
           <article class="evidence">
+            <p class="exhibit-label">Exhibit D-04 / Associated object</p>
             <h3>The steel balls</h3>
             <p>Gyro's steel balls are both weapons and evidence of his character. Their spiraling lines symbolize the cycle of teaching, loss, and adaptation. By entrusting their principles to Johnny, Gyro gives his partner a way to act in his absence.</p>
             <blockquote>“The golden rectangle is the most perfect form of the Spin.”</blockquote>
             <p>The geometric description makes achievement seem orderly, even when the race is chaotic. It also creates irony: Gyro has mastered a universal balance yet cannot control human politics or an ambush.</p>
           </article>
           <article class="evidence">
+            <p class="exhibit-label">Exhibit D-05 / Scene account</p>
             <h3>Gyro's final silence</h3>
             <p>At the end of the chase, the text depicts Gyro as removed from the story by a sudden, fatal blow. Johnny cannot receive a final set of instructions, and Gyro's corpse is left in circumstances controlled by his enemy. The lack of an orderly farewell increases the sense that the system, not Gyro's belief, created the result.</p>
             <p>The contrast between his talkative personality and his abrupt absence supports an interpretation of institutional violence. Valentine has the state, the route, and the opposition to force an unequal ending. The evidence points most strongly toward Valentine, with Gyro's loyalty and the King's command as contributing conditions.</p>
@@ -132,14 +204,20 @@
       </section>
 
       <section class="panel" id="related" aria-labelledby="related-title">
-        <p class="panel-kicker">Cross-reference</p>
+        <div class="document-heading">
+          <p class="panel-kicker">Cross-reference / Supplemental note</p>
+          <span class="classification">Context only</span>
+        </div>
         <h2 id="related-title">Related Case</h2>
         <p><strong>Potential connection:</strong> <em>Attack on Titan</em> and the fall of Eren Yeager. Eren and Gyro both begin with ideals of freedom or justice and become caught between personal loyalty and forces larger than themselves. Gyro serves a king even while recognizing moral contradictions, whereas Eren acts against a system after learning that external enemies are only part of a repeating cycle. Both stories connect noble goals to violent institutions and ask whether a person can preserve innocence after accepting a role within conflict.</p>
         <p>The same universal theme appears in both works: people can be destroyed by structures that claim to protect a population. Valentine and the authorities controlling Paradis turn a future goal into a justification for present sacrifice. Unlike Eren, Gyro does not seek control; he protects another person and passes knowledge forward. The contrast clarifies that the responsible force is not sacrifice itself, but those who convert individuals into tools for a nation's destiny.</p>
       </section>
 
       <section class="panel" id="conclusion" aria-labelledby="conclusion-title">
-        <p class="panel-kicker">Final determination</p>
+        <div class="document-heading">
+          <p class="panel-kicker">Final determination / Review sheet</p>
+          <span class="classification">Analytical finding</span>
+        </div>
         <h2 id="conclusion-title">Investigative Report</h2>
         <div class="conclusion">
           <p>Funny Valentine bears the greatest responsibility for Gyro Zeppeli's death. Valentine pursues the Saint's Corpse not as treasure, but as a political theory that permits sacrificing people for the United States. Gyro becomes trapped in Valentine's final campaign after the race brings them within reach of the same goal. His death follows a pattern of presidential ambushes and pursuit. The strongest evidence is Valentine's decision to use cross-dimensional conflict and violence to obtain the Corpse, supported by his belief that national greatness comes before individual lives.</p>
@@ -148,10 +226,13 @@
           <p>Characterization reveals society's warning. Gyro develops from a confident performer into a patient mentor, making his abrupt loss personal. Institutions exploit capable, compassionate people because their loyalty can be counted on. His death shows that a cause becomes dangerous when leaders treat citizens, children, and enemies as interchangeable parts of a national ideal.</p>
         </div>
         <div class="case-status">
+          <span>Subject: <strong>Gyro Zeppeli</strong></span>
           <span>Principal suspect: <strong>Funny Valentine</strong></span>
-          <span>Contributing factors: <strong>Royal command / Steel Ball Run</strong></span>
-          <span>Status: <strong>Closed - reopened for review</strong></span>
+          <span>Contributing factors: <strong>Royal command / race structure</strong></span>
+          <span>Assessment: <strong>Moderate confidence</strong></span>
+          <span>Review status: <strong>Reopened for analysis</strong></span>
         </div>
+        <p class="source-note"><strong>Assessment limit:</strong> Responsibility is an interpretation of the narrative. The source does not provide a forensic report, precise incident time, or complete independent witness record.</p>
       </section>
     </main>
   </div>
@@ -162,7 +243,7 @@
   </footer>
   <script>
     (() => {
-      const pattern = /(Johnny Joestar|Johnny|Funny Valentine|Valentine)/gi;
+      const pattern = /(Johnny Joestar|Funny Valentine|Gyro Zeppeli|Johnny|Valentine|Gyro)/gi;
       const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
       const textNodes = [];
 
@@ -180,7 +261,12 @@
         for (const part of parts) {
           if (!part) continue;
           const lower = part.toLowerCase();
-          if (lower === "johnny" || lower === "johnny joestar") {
+          if (lower === "gyro" || lower === "gyro zeppeli") {
+            const span = document.createElement("span");
+            span.className = "gyro-mention";
+            span.textContent = part;
+            fragment.appendChild(span);
+          } else if (lower === "johnny" || lower === "johnny joestar") {
             const span = document.createElement("span");
             span.className = "johnny-mention";
             span.textContent = part;
