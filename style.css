@@ -1,0 +1,69 @@
+/* Keep the existing layout and apply a green/blue palette based on #08a045. */
+@import url("https://cdn.jsdelivr.net/gh/reddeadplsss/reddeadplsss.github.io@44098b936bd1b6d3be4663d60d0989631a3dbd01/style.css");
+
+:root {
+  --green: #08a045;
+  --green-deep: #086b36;
+  --green-light: #72d49b;
+  --blue: #1683b5;
+  --blue-deep: #155878;
+  --blue-light: #75c4e3;
+  --panel-border: #42b878;
+  --emerald: var(--green-deep);
+  --emerald-bright: var(--green);
+  --pink: var(--green-light);
+  --red: var(--blue-deep);
+  --purple: var(--blue);
+}
+
+body {
+  background-image:
+    radial-gradient(#08a04518 1px, transparent 1px),
+    radial-gradient(#1683b518 1px, transparent 1px);
+}
+
+.glow-one { background: var(--green); }
+.glow-two { background: var(--blue); }
+
+h1 { text-shadow: 6px 6px 0 var(--green-deep), 10px 10px 0 #020709; }
+h2 { text-shadow: 3px 3px 0 var(--blue-deep); }
+h3, .eyebrow, .panel-kicker, .section-note { color: var(--green-light); }
+.hero .eyebrow, a { color: var(--blue-light); }
+a:hover, a:focus-visible { text-shadow: 0 0 12px #08a04566; }
+
+.top-nav {
+  border-color: var(--green-light);
+  box-shadow: 5px 5px 0 var(--green-deep), 9px 9px 0 #020709;
+}
+.hero-copy h2 { text-shadow: 2px 2px 0 var(--blue-deep); }
+.sticker-note { background: var(--blue); }
+.hero-doodle { color: var(--green); }
+
+.panel { box-shadow: 9px 10px 0 var(--shadow), 13px 14px 0 #08a04533; }
+.panel:hover { border-color: var(--green-light); box-shadow: 11px 12px 0 var(--shadow), 15px 16px 0 #08a04555; }
+.panel-interests { border-color: var(--blue); }
+.panel-projects { border-color: var(--green); }
+
+.handwritten-note { border-left-color: var(--green); background: #08a04518; }
+.interest-button { border-color: #42b878; background: var(--green-deep); }
+.interest:nth-child(2n) .interest-button { border-color: var(--blue-light); background: var(--blue-deep); }
+.interest:nth-child(3n) .interest-button { border-color: var(--green-light); background: #075b37; }
+.interest-content { border-color: #08a04577; }
+.project-number { background: var(--green-deep); }
+.project-note:nth-child(2) .project-number { background: var(--blue-deep); }
+.project-note:nth-child(3) .project-number { background: #1b6682; }
+.project-note:nth-child(4) .project-number { background: #258655; }
+
+.featured-post, .post-card, .mini-panel, .post-detail { border-color: var(--green); }
+.featured-post { background: linear-gradient(135deg, #075b37, #09171c 70%); }
+.post-card { border-color: var(--blue); background: #0d2633; }
+.post-card-two { border-color: var(--green); background: #102a27; }
+.mini-panel { border-color: var(--blue); }
+.embed-video { border-color: var(--green); }
+.social-button.discord { background: var(--blue-deep); }
+.social-button.youtube { background: var(--green-deep); }
+.site-footer a { color: var(--blue-light); }
+
+@media (max-width: 640px) {
+  .top-nav { box-shadow: 5px 5px 0 var(--green-deep), 9px 9px 0 #020709; }
+}
