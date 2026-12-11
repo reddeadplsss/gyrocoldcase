@@ -298,17 +298,19 @@ main {
 
 .profile-johnny {
   border-color: #8fd3ff;
-  background: linear-gradient(145deg, rgba(255, 105, 180, 0.24), rgba(143, 211, 255, 0.08));
+  background: linear-gradient(145deg, rgba(255, 105, 180, 0.32), rgba(143, 211, 255, 0.18));
 }
 
 .profile-johnny h3,
 .profile-johnny dt {
-  color: #8fd3ff;
+  color: #176f9e;
+  text-shadow: 0 1px 0 #bfe8ff;
 }
 
 .profile-johnny dd {
-  border-left: 3px solid rgba(255, 105, 180, 0.72);
+  border-left: 3px solid rgba(255, 105, 180, 0.88);
   padding-left: 0.45rem;
+  color: #1f2a31;
 }
 
 .profile-valentine {
@@ -455,8 +457,9 @@ blockquote {
 }
 
 .johnny-mention {
-  color: #8fd3ff;
-  background: rgba(255, 105, 180, 0.34);
+  color: #176f9e;
+  background: rgba(255, 105, 180, 0.48);
+  text-shadow: 0 1px 0 #bfe8ff;
   border-radius: 0.18em;
   padding-inline: 0.12em;
   box-decoration-break: clone;
