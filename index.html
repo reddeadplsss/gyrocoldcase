@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ax's personal website about coding, music, and projects.">
+  <meta name="theme-color" content="#24141b">
+  <title>Ax's Website</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&family=Special+Elite&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="background-glow glow-one" aria-hidden="true"></div>
+  <div class="background-glow glow-two" aria-hidden="true"></div>
+
+  <nav class="top-nav" aria-label="Main navigation">
+    <span class="nav-stamp" aria-hidden="true">AX!</span>
+    <a href="#about-me">about me</a>
+    <a href="#interests">interests</a>
+    <a href="#projects">projects</a>
+    <a href="#blog">blog</a>
+  </nav>
+
+  <div class="page-shell">
+    <header class="hero reveal">
+      <div class="hero-copy">
+        <p class="eyebrow">welcome</p>
+        <h1>ax!</h1>
+        <h2>all about me</h2>
+        <p class="hero-tagline">coding, music &amp; projects</p>
+      </div>
+
+      <!-- Collage: each figure pairs an image with a short caption. -->
+      <div class="hero-collage" aria-label="A collage of Ax's interests">
+        <figure class="sticker sticker-diavolo">
+          <img src="images/diavolo.jpg" alt="Diavolo from JoJo's Bizarre Adventure">
+          <figcaption>diavolo :drools:</figcaption>
+        </figure>
+        <figure class="sticker sticker-diego">
+          <img src="images/diego.jpg" alt="Diego Brando from JoJo's Bizarre Adventure">
+          <figcaption>diego..</figcaption>
+        </figure>
+        <figure class="sticker" style="top: 10rem; left: 18%; width: 7.5rem; transform: rotate(5deg);">
+          <img src="images/rissoto.jpg" alt="Rissoto Nero from JoJo's Bizarre Adventure">
+          <figcaption>rissoto</figcaption>
+        </figure>
+        <figure class="sticker" style="top: 2rem; right: 21%; width: 7.5rem; transform: rotate(7deg);">
+          <img src="images/tooleye.jpg" alt="An eye motif associated with Tool">
+          <figcaption>tool eye</figcaption>
+        </figure>
+        <figure class="sticker" style="left: 4%; bottom: 0.2rem; width: 7.5rem; transform: rotate(-6deg);">
+          <img src="images/crabnebula.jpg" alt="The Crab Nebula">
+          <figcaption>crab nebula</figcaption>
+        </figure>
+        <figure class="sticker" style="right: 17%; bottom: 0.2rem; width: 7.5rem; transform: rotate(-6deg);">
+          <img src="images/eyeofgod.jpg" alt="The Eye of God nebula">
+          <figcaption>eye of god</figcaption>
+        </figure>
+        <span class="sticker sticker-note">TOOL<br>♪ ♫ ♪</span>
+        <span class="hero-doodle" aria-hidden="true">✷</span>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section id="about-me" class="panel panel-about reveal" aria-labelledby="about-me-title">
+        <p class="panel-kicker">about this site</p>
+        <h2 id="about-me-title">about me <span aria-hidden="true">:3</span></h2>
+
+        <p>
+          hai, i'm ax, and this website is a little thing all abt me! i'll talk a little about myself below.
+        </p>
+        <p>
+          i'm learning HTML, and this is my second website. my first was "html-sandbox" on my GitHub.
+        </p>
+        <p>
+          i've been learning about computers and programming, and i've been trying to experiment with
+          things like GitHub, HTML, and
+          <a href="https://www.raspberrypi.com/" target="_blank" rel="noopener noreferrer">Raspberry Pi</a>.
+        </p>
+        <p>
+          i also absolutely love music. one of my favorite artists is
+          <a href="https://en.wikipedia.org/wiki/Tool_(band)" target="_blank" rel="noopener noreferrer">TOOL</a>.
+          i like them because the guitar, which is my favorite, always sounds incredible.
+        </p>
+        <p class="handwritten-note">currently learning: HTML &amp; CSS</p>
+      </section>
+
+      <section id="interests" class="panel panel-interests reveal" aria-labelledby="interests-title">
+        <p class="panel-kicker">my interests</p>
+        <h2 id="interests-title">interests <span aria-hidden="true">✷</span></h2>
+        <p class="section-lead">should i add more? 🤔 <span class="section-note">(i probably will later)</span></p>
+
+        <div class="interest-list">
+          <div class="interest">
+            <button type="button" class="interest-button" aria-expanded="false" aria-controls="interest-clowning">
+              <span> :o) clowning</span><span class="chevron" aria-hidden="true">+</span>
+            </button>
+            <div id="interest-clowning" class="interest-content" hidden>
+              <p>i absolutely love jesters, clowns, and doing clown makeup.</p>
+            </div>
+          </div>
+
+          <div class="interest">
+            <button type="button" class="interest-button" aria-expanded="false" aria-controls="interest-spirituality">
+              <span>☾ spirituality</span><span class="chevron" aria-hidden="true">+</span>
+            </button>
+            <div id="interest-spirituality" class="interest-content" hidden>
+              <p>i'm on an independent spiritual journey, and i'm educating myself on spiritual practices and Buddhism.</p>
+              <p>i will probably post on this website whenever i learn something new or do something new.</p>
+            </div>
+          </div>
+
+          <div class="interest">
+            <button type="button" class="interest-button" aria-expanded="false" aria-controls="interest-animation">
+              <span>animated media</span><span class="chevron" aria-hidden="true">+</span>
+            </button>
+            <div id="interest-animation" class="interest-content" hidden>
+              <h3>just a list of my favorite anime/animated shows</h3>
+              <p>jojo's bizarre adventure, DBZ, Hellsing, Neon Genesis Evangelion, Serial Experiments Lain, and Paprika (2006).</p>
+            </div>
+          </div>
+
+          <div class="interest">
+            <button type="button" class="interest-button" aria-expanded="false" aria-controls="interest-rp">
+              <span>rping / making oc's</span><span class="chevron" aria-hidden="true">+</span>
+            </button>
+            <div id="interest-rp" class="interest-content" hidden>
+              <p>i have an interest in making OC's with my partner, and then we either RP as the characters, or create lore and designs for them.</p>
+            </div>
+          </div>
+
+          <div class="interest">
+            <button type="button" class="interest-button" aria-expanded="false" aria-controls="interest-space">
+              <span>space!</span><span class="chevron" aria-hidden="true">+</span>
+            </button>
+            <div id="interest-space" class="interest-content" hidden>
+              <p>this one's kinda filler, i just wanted to add something. buttt i do have a huge interest in space and all of that stuff! i find it very pretty! one of my favorite nebulas is the [...]</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="panel panel-projects reveal" aria-labelledby="projects-title">
+        <p class="panel-kicker">things i'm working on</p>
+        <h2 id="projects-title">projects <span aria-hidden="true">⚒</span></h2>
+        <p>here's some of the stuff i've been working on and learning about.</p>
+
+        <div class="project-list">
+          <article class="project-note">
+            <span class="project-number">01</span>
+            <div><h3 id="project-personal-website">personal website</h3><p>my first website, built with HTML and CSS while learning how web development works.</p></div>
+          </article>
+          <article class="project-note">
+            <span class="project-number">02</span>
+            <div><h3 id="project-raspberry-pi">raspberry pi</h3><p>experimenting with Linux, Raspberry Pi, and different computer projects.</p></div>
+          </article>
+          <article class="project-note">
+            <span class="project-number">03</span>
+            <div><h3>youtube stuff</h3><p>i've been trying to get into YouTube and editing videos. i plan on making a video about spirituality or Buddhism for my next one.</p></div>
+          </article>
+          <article class="project-note">
+            <span class="project-number">04</span>
+            <div><h3 id="project-oc">oc stuff</h3><p>i'm working on a German OC named "Itchy." <a href="https://docs.google.com/document/d/1l0VjUp7Pug92AGEcwC1_rZrNrwJbqiKDgz9QGNg4eV0/edit?usp=sharing" target="_blank" rel="noopener noreferrer">view the OC lore</a></p></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="blog" class="panel panel-blog reveal blog-section" aria-labelledby="blog-title">
+        <div class="section-header">
+          <div><p class="panel-kicker">writing</p><h2 id="blog-title">the blog <span aria-hidden="true">✉</span></h2></div>
+        </div>
+
+        <aside class="blog-sidebar" aria-label="More from Ax">
+          <div class="mini-panel video-panel">
+            <h3>latest video <span aria-hidden="true">▶</span></h3>
+            <h4>new vid on saiyan saga coming soon... :eyes:</h4>
+            <figure class="embed-video">
+              <iframe src="https://www.youtube.com/embed/0WOOefYO5xE" title="A school project video by Ax: Namek review" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              <figcaption>namek review</figcaption>
+            </figure>
+          </div>
+          <div class="mini-panel elsewhere-panel">
+            <h3>elsewhere <span aria-hidden="true">↗</span></h3>
+            <div class="social-buttons" aria-label="Social links">
+              <a class="social-button discord" href="https://discord.gg/kMjQeyRpgW" target="_blank" rel="noopener noreferrer">Discord</a>
+              <a class="social-button youtube" href="https://www.youtube.com/@esprifo" target="_blank" rel="noopener noreferrer">YouTube</a>
+            </div>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p>visit my <a href="https://www.youtube.com/@esprifo" target="_blank" rel="noopener noreferrer">YouTube</a></p>
+    <span class="footer-small">Ax's Website</span>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll(".reveal").forEach((item, index) => {
+        item.style.animationDelay = `${index * 0.1}s`;
+      });
+
+      document.querySelectorAll(".interest-button").forEach((button) => {
+        const content = document.getElementById(button.getAttribute("aria-controls"));
+        const chevron = button.querySelector(".chevron");
+        if (!content) return;
+
+        button.addEventListener("click", () => {
+          const nextState = button.getAttribute("aria-expanded") !== "true";
+          button.setAttribute("aria-expanded", String(nextState));
+          if (chevron) chevron.textContent = nextState ? "−" : "+";
+          content.hidden = !nextState;
+          content.classList.toggle("open", nextState);
+        });
+      });
+    });
+  </script>
+</body>
+
+</html>
