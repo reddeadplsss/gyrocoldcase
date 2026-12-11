@@ -423,6 +423,25 @@ blockquote {
   font-family: "Special Elite", serif;
 }
 
+.johnny-mention {
+  color: #8fd3ff;
+  background: rgba(255, 105, 180, 0.34);
+  border-radius: 0.18em;
+  padding-inline: 0.12em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.valentine-mention {
+  color: #ff86b7;
+  background: rgba(239, 217, 138, 0.24);
+  border-radius: 0.18em;
+  padding-inline: 0.12em;
+  text-shadow: 0 1px 0 rgba(239, 217, 138, 0.62);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
 .conclusion {
   columns: 2;
   column-gap: 2.5rem;
