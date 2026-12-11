@@ -296,6 +296,37 @@ main {
   color: var(--purple-deep);
 }
 
+.profile-johnny {
+  border-color: #8fd3ff;
+  background: linear-gradient(145deg, rgba(255, 105, 180, 0.24), rgba(143, 211, 255, 0.08));
+}
+
+.profile-johnny h3,
+.profile-johnny dt {
+  color: #8fd3ff;
+}
+
+.profile-johnny dd {
+  border-left: 3px solid rgba(255, 105, 180, 0.72);
+  padding-left: 0.45rem;
+}
+
+.profile-valentine {
+  border-color: #ff86b7;
+  background: linear-gradient(145deg, rgba(239, 217, 138, 0.28), rgba(255, 134, 183, 0.12));
+}
+
+.profile-valentine h3,
+.profile-valentine dt {
+  color: #ff86b7;
+  text-shadow: 0 1px 0 rgba(239, 217, 138, 0.72);
+}
+
+.profile-valentine dd {
+  border-left: 3px solid rgba(239, 217, 138, 0.78);
+  padding-left: 0.45rem;
+}
+
 .profile dl {
   margin: 0.65rem 0 0;
 }
