@@ -102,6 +102,26 @@ a:focus-visible {
   background: var(--gold-light);
 }
 
+.spoiler-warning {
+  width: min(1040px, calc(100% - 2rem));
+  margin: 1.25rem auto -1.25rem;
+  padding: 0.75rem 1rem;
+  text-align: center;
+  color: #fff8dc;
+  background: #7a1833;
+  border: 2px solid #d6ac43;
+  box-shadow: 5px 5px 0 var(--purple-deep);
+  font-family: "Special Elite", serif;
+  font-size: clamp(0.78rem, 2vw, 1rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transform: rotate(-0.25deg);
+}
+
+.spoiler-warning strong {
+  font-weight: 700;
+}
+
 .page-shell {
   width: min(1040px, calc(100% - 2rem));
   margin: 0 auto;
