@@ -356,57 +356,23 @@ h3 {
   animation: spin-rotation 22s linear infinite reverse;
 }
 
-.case-seal-label {
-  position: relative;
-  z-index: 1;
-  max-width: 8.5rem;
-  font-family: "Special Elite", serif;
-  font-size: 1.15rem;
-  line-height: 1.25;
-  text-transform: uppercase;
-}
-
-.case-seal-label strong {
-  display: block;
-  margin-top: 0.35rem;
-  color: var(--gold-light);
-  font-size: 1.8rem;
-}
-
-.spin-orbit {
-  position: absolute;
-  z-index: 2;
-  inset: -0.7rem;
-  border: 1px solid rgba(214, 172, 67, 0.7);
-  border-radius: 50%;
-  pointer-events: none;
-  animation: spin-rotation 14s linear infinite;
-}
-
 .steel-ball {
   position: absolute;
   top: 50%;
-  left: 0;
-  width: 1.9rem;
+  left: 50%;
+  z-index: 2;
+  width: 5.5rem;
   aspect-ratio: 1;
   overflow: hidden;
-  border: 1px solid #45484a;
+  border: 2px solid #064b2e;
   border-radius: 50%;
   background:
-    radial-gradient(ellipse at 30% 23%, rgba(255, 255, 255, 0.98) 0 5%, transparent 28%),
-    radial-gradient(ellipse at 68% 76%, rgba(13, 49, 34, 0.85), transparent 44%),
-    linear-gradient(115deg, #344d43 0%, #d9e7dc 20%, #71947f 35%, #f5f8ee 48%, #52715f 65%, #c2d5c6 82%, #283c34 100%);
-  box-shadow: 0 2px 7px rgba(9, 7, 12, 0.55), inset 0 0 0 1px rgba(255, 255, 255, 0.72), inset -2px -3px 5px rgba(12, 17, 21, 0.55);
+    radial-gradient(ellipse at 30% 22%, rgba(212, 255, 224, 0.9) 0 4%, transparent 27%),
+    radial-gradient(ellipse at 68% 78%, rgba(0, 37, 19, 0.72), transparent 50%),
+    linear-gradient(115deg, #087641 0%, #36c978 24%, #078444 48%, #20aa5c 67%, #056335 100%);
+  box-shadow: 0 4px 12px rgba(9, 7, 12, 0.55), inset 0 0 0 2px rgba(173, 255, 196, 0.38), inset -4px -6px 9px rgba(0, 30, 16, 0.55);
   transform: translate(-50%, -50%);
   animation: ball-spin 1.8s linear infinite;
-}
-
-.steel-ball::before {
-  content: "";
-  position: absolute;
-  inset: 8%;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M52 50c-4-7-13-3-12 5 1 11 15 14 23 6 11-11 5-30-10-33-20-4-35 16-28 35 8 22 38 27 55 11' fill='none' stroke='%23145b3a' stroke-width='8' stroke-linecap='round' opacity='.55'/%3E%3Cpath d='M52 50c-4-7-13-3-12 5 1 11 15 14 23 6 11-11 5-30-10-33-20-4-35 16-28 35 8 22 38 27 55 11' fill='none' stroke='%230b3826' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
-  transform: rotate(-25deg);
 }
 
 .steel-ball::after {
@@ -1072,7 +1038,6 @@ blockquote {
 @media (prefers-reduced-motion: reduce) {
   .case-seal::before,
   .case-seal::after,
-  .spin-orbit,
   .steel-ball {
     animation: none;
   }
