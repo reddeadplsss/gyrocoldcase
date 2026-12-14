@@ -316,6 +316,8 @@ h3 {
 }
 
 .case-seal {
+  position: relative;
+  isolation: isolate;
   justify-self: end;
   width: 16rem;
   aspect-ratio: 1;
@@ -331,7 +333,32 @@ h3 {
   transform: rotate(7deg);
 }
 
-.case-seal span {
+.case-seal::before,
+.case-seal::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.case-seal::before {
+  inset: 18%;
+  border: 2px solid rgba(239, 217, 138, 0.72);
+  border-left-color: transparent;
+  border-right-color: var(--green-soft);
+  transform: rotate(-35deg) scaleY(0.42);
+  animation: spin-ellipse 5s linear infinite;
+}
+
+.case-seal::after {
+  inset: -0.7rem;
+  border: 1px dashed rgba(75, 30, 118, 0.62);
+  animation: spin-rotation 22s linear infinite reverse;
+}
+
+.case-seal-label {
+  position: relative;
+  z-index: 1;
   max-width: 8.5rem;
   font-family: "Special Elite", serif;
   font-size: 1.15rem;
@@ -339,11 +366,54 @@ h3 {
   text-transform: uppercase;
 }
 
-.case-seal strong {
+.case-seal-label strong {
   display: block;
   margin-top: 0.35rem;
   color: var(--gold-light);
   font-size: 1.8rem;
+}
+
+.spin-orbit {
+  position: absolute;
+  z-index: 2;
+  inset: -0.7rem;
+  border: 1px solid rgba(214, 172, 67, 0.7);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: spin-rotation 14s linear infinite;
+}
+
+.steel-ball {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 1.65rem;
+  aspect-ratio: 1;
+  border: 2px solid #6b6257;
+  border-radius: 50%;
+  background:
+    repeating-conic-gradient(from 0deg, #f8edc9 0deg 12deg, #766d61 13deg 18deg, #b9b1a1 19deg 30deg);
+  box-shadow: 0 2px 6px rgba(9, 7, 12, 0.45), inset 0 0 0 2px rgba(255, 255, 255, 0.52);
+  transform: translate(-50%, -50%);
+  animation: ball-spin 1.8s linear infinite;
+}
+
+@keyframes spin-rotation {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spin-ellipse {
+  to {
+    transform: rotate(325deg) scaleY(0.42);
+  }
+}
+
+@keyframes ball-spin {
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
 }
 
 main {
@@ -973,6 +1043,15 @@ blockquote {
 .site-footer::before {
   content: "FILE COPY · NOT AN OFFICIAL RECORD";
   color: var(--green-deep);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .case-seal::before,
+  .case-seal::after,
+  .spin-orbit,
+  .steel-ball {
+    animation: none;
+  }
 }
 
 @media (max-width: 760px) {
