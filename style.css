@@ -361,31 +361,12 @@ h3 {
   top: 50%;
   left: 50%;
   z-index: 2;
-  width: 5.5rem;
+  width: 6rem;
   aspect-ratio: 1;
-  overflow: hidden;
-  border: 2px solid #064b2e;
-  border-radius: 50%;
-  background:
-    radial-gradient(ellipse at 30% 22%, rgba(212, 255, 224, 0.9) 0 4%, transparent 27%),
-    radial-gradient(ellipse at 68% 78%, rgba(0, 37, 19, 0.72), transparent 50%),
-    linear-gradient(115deg, #087641 0%, #36c978 24%, #078444 48%, #20aa5c 67%, #056335 100%);
-  box-shadow: 0 4px 12px rgba(9, 7, 12, 0.55), inset 0 0 0 2px rgba(173, 255, 196, 0.38), inset -4px -6px 9px rgba(0, 30, 16, 0.55);
+  background: url("images/spinningspinnging.png") center / contain no-repeat;
+  filter: drop-shadow(0 3px 4px rgba(9, 7, 12, 0.55));
   transform: translate(-50%, -50%);
   animation: ball-spin 1.8s linear infinite;
-}
-
-.steel-ball::after {
-  content: "";
-  position: absolute;
-  top: 15%;
-  left: 24%;
-  width: 23%;
-  height: 10%;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.9);
-  filter: blur(0.5px);
-  transform: rotate(-35deg);
 }
 
 @keyframes spin-rotation {
